@@ -41,7 +41,7 @@ READ_FIRST
         LD R3, SAVE_R3
         LD R7, SAVE_R7
 
-        RET
+RET
 
 NEG_ASCII_ZERO .FILL xFFD0
 

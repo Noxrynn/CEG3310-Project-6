@@ -36,7 +36,7 @@ PRINT_ONES
         LD R3, SAVE_R3
         LD R7, SAVE_R7
 
-        RET
+RET
 
 ASCII_ZERO .FILL x0030
 
