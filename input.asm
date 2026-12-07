@@ -1,4 +1,3 @@
-
 .ORIG x4000
 
 INPUT_TRAP
