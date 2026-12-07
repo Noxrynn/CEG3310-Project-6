@@ -213,15 +213,15 @@ LOWERCASE_Q .FILL x0071
 LOWERCASE_R .FILL x0072
 LOWERCASE_S .FILL x0073
 
-HEAP_NEXT   .FILL x7000
-FREE_HEAD   .FILL x0000
-NEWLINE     .FILL x000A
-
 PROMPT_MENU .STRINGz 	"Available options:\np - Print linked list\na - Add value to linked list\nr - Remove value from linked list\nq - Quit\nChoose an option: "
 PROMPT_PRINT .STRINGz 	"\nContents of the linked list: \n"
 PROMPT_ADD .STRINGz 	"\nType a number to add: \n"
 PROMPT_REMOVE .STRINGz 	"\nType a number to remove: \n"
 ARROW .STRINGz " -> "
+
+HEAP_NEXT   .FILL x7000
+FREE_HEAD   .FILL x0000
+NEWLINE     .FILL x000A
 
 ; void printList(node_t **head)
 PRINT_LIST
